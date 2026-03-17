@@ -1,0 +1,26 @@
+name: VoC Weekly Slack Reminder
+
+on:
+  schedule:
+    # Every Monday at 5pm UTC = 12pm CDT (UTC-5)
+    # Change to '0 18 * * 1' in winter for 12pm CST (UTC-6)
+    - cron: '0 17 * * 1'
+  workflow_dispatch: # Allows manual trigger from GitHub UI for testing
+
+jobs:
+  send-reminder:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Run VoC bot
+        run: node index.js
+        env:
+          SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
+          SLACK_CHANNEL_ID: ${{ secrets.SLACK_CHANNEL_ID }}
