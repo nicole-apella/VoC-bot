@@ -32,6 +32,7 @@
  */
 
 const ROTATION = [
+  { date: "2026-03-16", slack: "@nicole" },
   { date: "2026-03-23", slack: "@rachel.cobb" },
   { date: "2026-03-30", slack: "@carrie" },
   { date: "2026-04-06", slack: "@connor" },
