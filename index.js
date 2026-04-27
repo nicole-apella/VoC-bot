@@ -40,7 +40,7 @@ const ROTATION = [
   { date: "2026-04-20", slack: "@brandon.ortega" },
   { date: "2026-04-27", slack: "@liz.hansen" },
   { date: "2026-05-04", slack: "@nicole" },
-  { date: "2026-05-11", slack: "@rachel.cobb" },
+  { date: "2026-05-11", slack: "@liz.hansen" },
   { date: "2026-05-18", slack: "@carrie" },
   { date: "2026-05-25", slack: "@connor" },
   { date: "2026-06-01", slack: "@maxwell" },
