@@ -32,13 +32,6 @@
  */
 
 const ROTATION = [
-  { date: "2026-03-16", slack: "@nicole" },
-  { date: "2026-03-23", slack: "@carrie" },
-  { date: "2026-03-30", slack: "@connor" },
-  { date: "2026-04-06", slack: "@rachel.cobb" },
-  { date: "2026-04-13", slack: "@heidi" },
-  { date: "2026-04-20", slack: "@brandon.ortega" },
-  { date: "2026-04-27", slack: "@liz.hansen" },
   { date: "2026-05-04", slack: "@nicole" },
   { date: "2026-05-11", slack: "@liz.hansen" },
   { date: "2026-05-18", slack: "@carrie" },
@@ -47,11 +40,11 @@ const ROTATION = [
   { date: "2026-06-08", slack: "@heidi" },
   { date: "2026-06-15", slack: "@brandon.ortega" },
   { date: "2026-06-22", slack: "@liz.hansen" },
-  { date: "2026-06-29", slack: "@nicole" },
-  { date: "2026-07-06", slack: "@rachel.cobb" },
-  { date: "2026-07-13", slack: "@carrie" },
-  { date: "2026-07-20", slack: "@connor" },
-  { date: "2026-07-27", slack: "@maxwell" },
+  { date: "2026-06-29", slack: "@carrie" },
+  { date: "2026-07-06", slack: "@connor" },
+  { date: "2026-07-13", slack: "@maxwell" },
+  { date: "2026-07-20", slack: "@heidi" },
+  { date: "2026-07-27", slack: "@brandon.ortega" },
   // Add more weeks here ↓
 ];
 
